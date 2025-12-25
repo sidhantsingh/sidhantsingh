@@ -1,3 +1,15 @@
+# Hey there!🙋‍♂️, I'm Sidhant Singh
+**PLSQL DEVELOPER | DATA ANALYTICS | UNIX | PYTHON | KENAN | IRB BILLING**
+
+Email Me 👉 ✉️ sidhantsingh700@gmail.com For Collaboration/Project or Anything Else. 😊😊
+
+- 🔭 **I’m currently working on: Backend - Databases(Oracle SQL/PostgreSQL/PLSQL)
+- 🌱 **I’m currently learning: MS Power BI/Advanced Excel/Salesforce
+- 👯 **I’m looking to collaborate on: Data Analystics/BigData Projects
+- 💬 **Ask me about: Collaboration, Tech Support, Real-Time Projects
+- 😄 **Pronouns: He/Him
+- ⚡ **Fun fact: I Love Data and Data loves me
+**
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sidhant-singh-ss) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sidhantsingh700@gmail.com) 
